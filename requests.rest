@@ -1,0 +1,8 @@
+POST http://localhost:3000/SignUP HTTP/1.1
+Content-Type: application/json
+
+{
+    "name":"ali",
+    "email":"al@gmail.com",
+    "password":"234444444"
+}
