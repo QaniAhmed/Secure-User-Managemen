@@ -1,0 +1,10 @@
+POST http://localhost:3000/register HTTP/1.1
+Content-Type: application/json
+
+{
+    "name":"abo",
+    "email":"alwarya000@gmail.com",
+    "password":"234444444"
+}
+###
+GET http://localhost:3000/verify-email?token=911bed644b2d70536caeacf1f99282dddb940f9a47fdb3e356f2a26d7d354425 HTTP/1.1
