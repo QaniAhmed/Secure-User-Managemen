@@ -6,7 +6,7 @@ import { sendVerificationEmail } from "../utils/mailer.js";
 
 const register = Router();
 
-register.post("/register", async (req, res, next) => {
+register.post("/", async (req, res, next) => {
   const email = req.body.email;
   const name = req.body.name;
   const password = req.body.password;

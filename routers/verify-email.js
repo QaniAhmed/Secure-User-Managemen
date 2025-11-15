@@ -4,7 +4,7 @@ import db from "../config/db.js";
 // import bodyParser from "body-parser";
 // verify_email.use(bodyParser.json());
 
-verify_email.use("/", async (req, res, next) => {
+verify_email.get("/", async (req, res, next) => {
   const user_token = req.query.token;
   console.log(user_token);
   try {
