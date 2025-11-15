@@ -16,7 +16,7 @@ const transporter = nodemailer.createTransport({
 });
 
 export async function sendVerificationEmail(email, token) {
-  const verificationLink = `https://test.com/verify-email?token=${token}`;
+  const verificationLink = `http://localhost:3000/verify-email?token=${token}`;
 
   const mailOptions = {
     from: '"Your App Name" node.js Test ',
